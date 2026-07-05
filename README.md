@@ -1,5 +1,5 @@
 # 💫 About Me:
-## About Me 🚀<br><br>🔭 I’m currently working on Full-Stack Web Development projects using React, Node.js, and MongoDB.<br><br>👯 I’m looking to collaborate on Open Source and MERN Stack projects.<br><br>🤝 I’m looking for help with improving System Design and Cloud Technologies (AWS).<br><br>🌱 I’m currently learning Next.js, TypeScript, FastAPI, and Docker.<br><br>💬 Ask me about React.js, JavaScript, Node.js, Express.js, MongoDB, and REST APIs.<br><br>⚡ Fun fact: I enjoy building real-world applications and continuously learning new technologies to become a better Full-Stack Developer.
+## About Me 🚀<br><br>🔭 I’m currently exploring Full-Stack Web Development and building projects with React, Node.js, Express.js and MongoDB.<br><br>👯 I’m looking to collaborate on Open Source and MERN Stack projects.<br><br>🤝 I’m looking for help with improving System Design and Cloud Technologies (AWS).<br><br>🌱 I’m currently learning Next.js, TypeScript, FastAPI, and Docker.<br><br>💬 Ask me about React.js, JavaScript, Node.js, Express.js, MongoDB, and REST APIs.<br><br>⚡ Fun fact: I enjoy building real-world applications and continuously learning new technologies to become a better Full-Stack Developer.
 
 
 ## 🌐 Socials:
